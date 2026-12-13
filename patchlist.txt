@@ -1,4 +1,1 @@
-System/ItemName-e.dat
-System/EtcItemgrp.dat
-System/SkillName-e.dat
-System/Skillgrp.dat
+
