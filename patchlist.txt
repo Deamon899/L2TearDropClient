@@ -1,1 +1,2 @@
-
+system/SkillName-e.dat
+system/Skillgrp.dat
