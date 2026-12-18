@@ -1,2 +1,3 @@
 system/SkillName-e.dat
 system/Skillgrp.dat
+system/L2.ini
