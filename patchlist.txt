@@ -1,1 +1,2 @@
-
+system/Weapongrp.dat
+system/ItemName-e.dat
