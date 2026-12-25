@@ -1,6 +1,1 @@
-system/Weapongrp.dat
-system/ItemName-e.dat
-system/Armorgrp.dat
-system/NpcName-e.dat
-system/Npcgrp.dat
-Animations/LineageNPCs_shrineteleport.ukx
+
