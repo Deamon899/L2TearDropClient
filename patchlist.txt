@@ -1,1 +1,4 @@
 system/interface.u
+system/SkillName-e.dat
+system/Skillgrp.dat
+SysTextures/RebirthIcons.utx
